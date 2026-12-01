@@ -288,15 +288,17 @@
       },
       "logo": {
         "full_color": "cherry-11/logo/cherry-11_full_color_1024.png",
+        "full_color_transparent": "cherry-11/logo/cherry-11_full_color_transparent.png",
         "full_white": null,
         "full_black": null,
         "full_svg": null,
-        "symbol_color": null
+        "symbol_color": "cherry-11/logo/cherry-11_symbol_color.png"
       },
       "photo": {
         "path": "photos/store-cherry-building.webp",
         "kind": "建筑外观实拍（非店内照）",
-        "caption": "Cherry 11 所在的セブンビル外观"
+        "caption": "Cherry 11 所在的セブンビル外观",
+        "deprecated": "2026-12 迁店后作废"
       },
       "area": {
         "zh": "高田马场",
