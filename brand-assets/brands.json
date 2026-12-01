@@ -287,12 +287,13 @@
         "full": "Cherry 11 Nail Salon"
       },
       "logo": {
-        "full_color": "cherry-11/logo/cherry-11_full_color_1024.png",
-        "full_color_transparent": "cherry-11/logo/cherry-11_full_color_transparent.png",
-        "full_white": null,
-        "full_black": null,
-        "full_svg": null,
-        "symbol_color": "cherry-11/logo/cherry-11_symbol_color.png"
+        "full_color": "cherry-11/logo/v2/logo-png/cherry11-logo-horizontal.png",
+        "full_color_transparent": "cherry-11/logo/v2/logo-png/cherry11-logo-horizontal.png",
+        "full_white": "cherry-11/logo/v2/logo-png/cherry11-logo-mono-white.png",
+        "full_black": "cherry-11/logo/v2/logo-png/cherry11-logo-mono-black.png",
+        "full_svg": "cherry-11/logo/v2/logo-svg/cherry11-logo-horizontal.svg",
+        "symbol_color": "cherry-11/logo/v2/logo-png/cherry11-symbol.png",
+        "favicon": "cherry-11/logo/v2/icons/cherry11-icon-32.png"
       },
       "photo": {
         "path": "photos/store-cherry-building.webp",
@@ -309,100 +310,72 @@
       },
       "colors": {
         "primary": {
-          "hex": "#520207",
-          "source": "logo",
-          "confirmed": false,
-          "contrastWhite": 15.323,
-          "contrastSiteBackground": 14.638,
+          "hex": "#A3192F",
+          "source": "brand-kit-2026-12",
+          "confirmed": true,
+          "contrastWhite": 7.671,
+          "contrastSiteBackground": 7.296,
           "textAllowed": true,
           "smallGraphicAllowed": true
         },
         "palette": [
           {
-            "hex": "#520207",
-            "source": "logo",
-            "confirmed": false,
-            "contrastWhite": 15.323,
-            "contrastSiteBackground": 14.638,
-            "textAllowed": true,
-            "smallGraphicAllowed": true
-          },
-          {
-            "hex": "#DEA794",
-            "source": "logo",
-            "confirmed": false,
-            "contrastWhite": 2.087,
-            "contrastSiteBackground": 1.994,
-            "textAllowed": false,
-            "smallGraphicAllowed": false
-          },
-          {
-            "hex": "#7A3029",
-            "source": "logo",
-            "confirmed": false,
-            "contrastWhite": 9.201,
-            "contrastSiteBackground": 8.79,
-            "textAllowed": true,
-            "smallGraphicAllowed": true
-          },
-          {
-            "hex": "#B63042",
-            "source": "site-css",
-            "confirmed": false,
-            "contrastWhite": 6.016,
-            "contrastSiteBackground": 5.748,
-            "textAllowed": true,
-            "smallGraphicAllowed": true
-          },
-          {
             "hex": "#A3192F",
-            "source": "site-css",
-            "confirmed": false,
+            "source": "brand-kit-2026-12",
+            "confirmed": true,
             "contrastWhite": 7.671,
-            "contrastSiteBackground": 7.329,
+            "contrastSiteBackground": 7.296,
             "textAllowed": true,
             "smallGraphicAllowed": true
           },
           {
-            "hex": "#FFFFFF",
-            "source": "site-css",
-            "confirmed": false,
-            "contrastWhite": 1.0,
-            "contrastSiteBackground": 1.047,
-            "textAllowed": false,
-            "smallGraphicAllowed": false
-          },
-          {
-            "hex": "#FBEDF0",
-            "source": "site-css",
-            "confirmed": false,
-            "contrastWhite": 1.137,
-            "contrastSiteBackground": 1.086,
-            "textAllowed": false,
-            "smallGraphicAllowed": false
-          },
-          {
-            "hex": "#F2CBD3",
-            "source": "site-css",
-            "confirmed": false,
-            "contrastWhite": 1.473,
-            "contrastSiteBackground": 1.407,
-            "textAllowed": false,
-            "smallGraphicAllowed": false
-          },
-          {
-            "hex": "#B4505F",
-            "source": "site-css",
-            "confirmed": false,
-            "contrastWhite": 4.937,
-            "contrastSiteBackground": 4.717,
+            "hex": "#520207",
+            "source": "brand-kit-2026-12",
+            "confirmed": true,
+            "contrastWhite": 15.323,
+            "contrastSiteBackground": 14.573,
             "textAllowed": true,
             "smallGraphicAllowed": true
+          },
+          {
+            "hex": "#C98670",
+            "source": "brand-kit-2026-12",
+            "confirmed": true,
+            "contrastWhite": 2.946,
+            "contrastSiteBackground": 2.802,
+            "textAllowed": false,
+            "smallGraphicAllowed": false
+          },
+          {
+            "hex": "#FFF8F3",
+            "source": "brand-kit-2026-12",
+            "confirmed": true,
+            "contrastWhite": 1.051,
+            "contrastSiteBackground": 1.0,
+            "textAllowed": false,
+            "smallGraphicAllowed": false
+          },
+          {
+            "hex": "#FCE8EC",
+            "source": "brand-kit-2026-12",
+            "confirmed": true,
+            "contrastWhite": 1.174,
+            "contrastSiteBackground": 1.116,
+            "textAllowed": false,
+            "smallGraphicAllowed": false
+          },
+          {
+            "hex": "#E6B49F",
+            "source": "brand-kit-2026-12",
+            "confirmed": true,
+            "contrastWhite": 1.843,
+            "contrastSiteBackground": 1.753,
+            "textAllowed": false,
+            "smallGraphicAllowed": false
           }
         ]
       },
       "missing": [
-        "现有原色文件保留近白底；缺透明或矢量原稿及独立symbol。",
         "照片背景为建筑外观，非店内照。"
       ]
     }
